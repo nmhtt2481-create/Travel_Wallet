@@ -1,0 +1,10 @@
+# Зависимости проекта Travel Wallet. Python 3.11+.
+# Установка: pip install -r requirements.txt
+
+# Основные зависимости
+pyTelegramBotAPI==4.38.0
+requests==2.34.2
+python-dotenv==1.2.4
+
+# Зависимости для тестирования
+pytest==9.2.0

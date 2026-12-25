@@ -1,0 +1,22 @@
+# Секреты — никогда не публикуются
+.env
+.env.*
+!.env.example
+
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Данные бота: база, её служебные файлы SQLite и журнал
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Резервные копии базы
+backup/
+*.bak
